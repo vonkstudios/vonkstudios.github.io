@@ -3,12 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vonk Studios | Indie Game Studio</title>
+    <title>Vonk Studios | Independent Game Developer</title>
     
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+    <!-- Added Londrina Solid for the logo text -->
+    <link href="https://fonts.googleapis.com/css2?family=Londrina+Solid:wght@400;900&family=Outfit:wght@300;400;600&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
 
     <style>
         /* CSS Variables for Brand Colors */
@@ -20,6 +21,7 @@
             --text-muted: #a0a0b0;
             --brand-green: #3bf580;
             --brand-pink: #ff1493;
+            --brand-yellow: #eaff6b; /* Added for optional text shadows */
         }
 
         /* Base Styles */
@@ -39,12 +41,47 @@
             margin: 0;
         }
 
+        /* HTML Brand Logo Styling */
+        .brand-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .brand-logo img {
+            height: 50px;
+            width: 50px;
+            border-radius: 50%;
+        }
+
+        .brand-text {
+            font-family: 'Londrina Solid', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            line-height: 0.8;
+            margin-top: 4px;
+        }
+
+        .brand-text .vonk {
+            font-size: 32px;
+            color: #ffffff;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .brand-text .studios {
+            font-size: 26px;
+            color: var(--brand-pink);
+        }
+
         /* Navigation */
         nav {
             position: fixed;
             top: 0;
             width: 100%;
-            background: rgba(13, 13, 18, 0.9);
+            background: rgba(13, 13, 18, 0.95);
             backdrop-filter: blur(10px);
             z-index: 1000;
             border-bottom: 1px solid rgba(255, 255, 255, 0.05);
@@ -53,15 +90,10 @@
         .nav-container {
             max-width: 1100px;
             margin: 0 auto;
-            padding: 15px 30px;
+            padding: 12px 30px;
             display: flex;
             justify-content: space-between;
             align-items: center;
-        }
-
-        .nav-logo {
-            height: 45px;
-            width: auto;
         }
 
         .nav-links a {
@@ -292,19 +324,21 @@
         /* Footer */
         footer {
             background: #0a0a0e;
-            padding: 40px 30px;
+            padding: 50px 30px 40px;
             text-align: center;
             border-top: 1px solid rgba(255, 255, 255, 0.05);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
         }
 
-        .footer-logo {
-            height: 30px;
+        .footer-brand {
             margin-bottom: 20px;
             opacity: 0.5;
             transition: opacity 0.3s ease;
         }
 
-        .footer-logo:hover {
+        .footer-brand:hover {
             opacity: 1;
         }
 
@@ -341,6 +375,12 @@
                 font-size: 3em;
             }
         }
+        
+        @media (max-width: 500px) {
+            .nav-links {
+                display: none; /* Hide links on very small screens for simplicity */
+            }
+        }
     </style>
 </head>
 <body>
@@ -348,9 +388,15 @@
     <!-- Navigation -->
     <nav>
         <div class="nav-container">
-            <a href="#">
-                <img src="logo-pink-green-shadows-wordmark.png" alt="Vonk Studios" class="nav-logo">
+            <!-- New HTML-based logo with Londrina font -->
+            <a href="#" class="brand-logo">
+                <img src="logo-pink-green-circle.png" alt="Vonk Studios Icon">
+                <div class="brand-text">
+                    <span class="vonk">VONK</span>
+                    <span class="studios">studios</span>
+                </div>
             </a>
+            
             <div class="nav-links">
                 <a href="#games">GAMES</a>
                 <a href="#about">ABOUT</a>
@@ -374,6 +420,7 @@
             
             <div class="game-showcase">
                 <div class="game-icon-wrapper">
+                    <!-- Google Play Store icon -->
                     <img src="https://play-lh.googleusercontent.com/Y32QSmiMWeeUnhZ6XxJnXO95i_Teun41l3pi9ucEZsE9-BbfdZUMqzg0TP-VSJ6qDFedikE6sVtpL36MQ4Xh-w=w240-h480-rw" alt="Transonic Game Art">
                 </div>
                 <div class="game-info">
@@ -409,9 +456,9 @@
                 </div>
             </div>
             
-            <!-- Using the mascot logo as a floating element in the about section -->
+            <!-- Floating mascot in the about section -->
             <div class="about-image">
-                <img src="logo-pink-green-circle.png" alt="Vonk Studios Mascot">
+                <img src="logo-pink-green-s.png" alt="Vonk Studios Mascot">
             </div>
         </section>
 
@@ -419,7 +466,14 @@
 
     <!-- Footer -->
     <footer>
-        <img src="logo-pink-green-shadows-wordmark.png" alt="Vonk Studios" class="footer-logo">
+        <!-- New HTML-based logo replicated in the footer -->
+        <a href="#" class="brand-logo footer-brand">
+            <img src="logo-pink-green-circle.png" alt="Vonk Studios Icon">
+            <div class="brand-text">
+                <span class="vonk">VONK</span>
+                <span class="studios">studios</span>
+            </div>
+        </a>
         <p>&copy; 2026 Vonk Studios. All rights reserved.</p>
     </footer>
 
