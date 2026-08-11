@@ -4,11 +4,10 @@
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-J13PZL03DE"></script>
     <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-J13PZL03DE');
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-J13PZL03DE');
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -101,6 +100,7 @@
             --text-muted: #a0a0b0;
             --brand-green: #3bf580;
             --brand-pink: #ff1493;
+            --brand-cyan: #7bf8ff;
             --brand-yellow: #eaff6b; /* Added for optional text shadows */
         }
 
@@ -139,8 +139,8 @@
         }
 
         h1, h2, h3, h4 {
-            font-family: 'Rajdhani', sans-serif;
-            text-transform: uppercase;
+            font-family: 'Poppins', sans-serif;
+            text-transform: lowercase;
             letter-spacing: 1px;
             margin: 0;
         }
@@ -208,7 +208,7 @@
         }
 
         .nav-links a:hover {
-            color: var(--brand-green);
+            color: var(--brand-cyan);
         }
 
         /* Hero Section */
@@ -280,7 +280,7 @@
         }
 
         .text-gradient {
-            background: linear-gradient(90deg, var(--brand-green), var(--brand-pink));
+            background: linear-gradient(90deg, var(--brand-cyan), var(--brand-pink));
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
@@ -334,7 +334,7 @@
             position: absolute;
             top: 0; left: 0; right: 0;
             height: 2px;
-            background: linear-gradient(90deg, var(--brand-green), var(--brand-pink));
+            background: linear-gradient(90deg, var(--brand-cyan), var(--brand-pink));
             z-index: 1;
         }
 
@@ -386,7 +386,7 @@
 
         .tag {
             background: rgba(59, 245, 128, 0.1);
-            color: var(--brand-green);
+            color: var(--brand-cyan);
             padding: 6px 12px;
             border-radius: 4px;
             font-size: 0.85em;
@@ -441,7 +441,7 @@
             content: '';
             width: 34px;
             height: 4px;
-            background: linear-gradient(90deg, var(--brand-green), var(--brand-pink));
+            background: linear-gradient(90deg, var(--brand-cyan), var(--brand-pink));
             border-radius: 2px;
             position: absolute;
             top: 54px;
@@ -507,7 +507,7 @@
 
         .stat h4 {
             font-size: 2.5em;
-            color: var(--brand-green);
+            color: var(--brand-cyan);
         }
 
         .stat span {
@@ -577,7 +577,7 @@
 
         .footer-social a:hover {
             opacity: 1;
-            color: var(--brand-green);
+            color: var(--brand-cyan);
         }
 
         .footer-social svg {
@@ -651,7 +651,8 @@
     <header class="hero">
         <div class="hero-content">
             <p class="eyebrow">A Family Game Studio in Auckland</p>
-            <h1>Small <span class="text-gradient">Spark.</span> Big Worlds.</h1>
+            <h1>Small <span class="text-gradient">Spark.</span> Big Ideas.</h1>
+            <!-- <h1>Small Spark. Big Ideas.</h1> -->
             <p class="hero-sub">A small indie video game development studio based in Auckland, New Zealand. Family-run, having fun, one game at a time.</p>
             <div class="hero-actions">
                 <a href="https://play.google.com/store/apps/details?id=transonic.vonk.com" class="btn" target="_blank" rel="noopener noreferrer">Play Transonic</a>
@@ -673,7 +674,7 @@
                         <img src="https://play-lh.googleusercontent.com/Y32QSmiMWeeUnhZ6XxJnXO95i_Teun41l3pi9ucEZsE9-BbfdZUMqzg0TP-VSJ6qDFedikE6sVtpL36MQ4Xh-w=w240-h480-rw" alt="Transonic retro-futuristic endless runner game art">
                     </div>
                     <div class="game-info">
-                        <h3>Transonic</h3>
+                        <h3 style="text-transform: uppercase;">Transonic</h3>
                         <div class="game-tags">
                             <span class="tag">Endless Runner</span>
                             <span class="tag">Retro-Futuristic</span>
