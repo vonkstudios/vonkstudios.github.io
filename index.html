@@ -395,6 +395,24 @@
             text-transform: uppercase;
         }
 
+        .google-play-btn {
+            display: inline-block;
+            margin-left: -10px;
+        }
+
+        .google-play-btn img {
+            height: auto;
+            width: 250px;
+            display: block;
+            transition: transform 0.3s ease, filter 0.3s ease;
+            filter: drop-shadow(0 4px 15px rgba(0, 0, 0, 0.4));
+        }
+
+        .google-play-btn:hover img {
+            transform: translateY(-2px) scale(1.03);
+            filter: drop-shadow(0 8px 25px rgba(59, 245, 128, 0.3));
+        }
+
         .btn {
             display: inline-block;
             padding: 15px 35px;
@@ -425,10 +443,10 @@
 
         .screenshot-gallery::before {
             content: 'Screenshots';
-            font-family: 'Rajdhani', sans-serif;
+            font-family: 'Poppins', sans-serif;
             font-weight: 700;
             letter-spacing: 2px;
-            text-transform: uppercase;
+            text-transform: lowercase;
             font-size: 1.3em;
             color: var(--text-main);
             display: flex;
@@ -673,9 +691,8 @@
     <!-- Hero Section -->
     <header class="hero">
         <div class="hero-content">
-            <p class="eyebrow">A Family Game Studio in Auckland</p>
+            <p class="eyebrow">MADE WITH LOVE. PLAYED WITH JOY.</h1></p>
             <h1>Small <span class="text-gradient">Spark.</span> Big Ideas.</h1>
-            <!-- <h1>Small Spark. Big Ideas.</h1> -->
             <p class="hero-sub">A small indie video game development studio based in Auckland, New Zealand. Family-run, having fun, one game at a time.</p>
             <div class="hero-actions">
                 <a href="https://play.google.com/store/apps/details?id=transonic.vonk.com" class="btn btn-outline" target="_blank" rel="noopener noreferrer">Play Transonic</a>
@@ -704,8 +721,9 @@
                             <span class="tag">Arcade</span>
                         </div>
                         <p>Strap in and prepare for terminal velocity. TRANSONIC is a blistering, retro-futuristic endless runner that tests your reflexes at the absolute limit. Hurtle down a neon-drenched cyber-grid where the laws of physics are just a suggestion.</p>
-                        <p>There is no finish line. There is no victory lap. In this synthwave-fueled race against time, the game doesn’t end ... you do.</p>
-                        <a href="https://play.google.com/store/apps/details?id=transonic.vonk.com" class="btn" target="_blank" rel="noopener noreferrer">Play on Android</a>
+                        <a href="https://play.google.com/store/apps/details?id=transonic.vonk.com" class="google-play-btn" target="_blank" rel="noopener noreferrer">
+                            <img src="google-play-button-white.png" alt="Get it on Google Play">
+                        </a>
                     </div>
                 </div>
 
@@ -739,17 +757,6 @@
                 <!-- <p>Vonk isn't just about making games. It's a way to teach our kids how a real creative business actually works: the strategy behind a launch, the budget behind a decision, the marketing behind getting anyone to notice. We want them to learn by doing, not by hearing about it.</p> -->
                 <p>Transonic, our first release, was a small, fast arcade game built to walk through the whole cycle of shipping something real, start to finish. Now we're deep in the ideation stage of something bigger: a simulation game we want to feel unmistakably, authentically kiwi.</p>
                 <p>We're small, we're independent, and we're just getting started.</p>
-
-                <!-- <div class="about-stats">
-                    <div class="stat">
-                        <h4>2026</h4>
-                        <span>Founded</span>
-                    </div>
-                    <div class="stat">
-                        <h4>1</h4>
-                        <span>Title Released</span>
-                    </div>
-                </div> -->
             </div>
 
             <!-- Discord CTA in the about section -->
