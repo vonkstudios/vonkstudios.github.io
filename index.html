@@ -244,6 +244,41 @@
             margin-bottom: 20px;
         }
 
+        .hero .eyebrow {
+            font-family: 'Londrina Solid', sans-serif;
+            color: var(--brand-pink);
+            text-transform: uppercase;
+            font-size: 1em;
+            letter-spacing: 3px;
+            margin-bottom: 14px;
+            text-shadow: 0 0 18px rgba(255, 20, 147, 0.4);
+        }
+
+        .hero-sub {
+            max-width: 620px;
+            margin: 0 auto 30px;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 18px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--text-main);
+            border: 2px solid var(--text-main);
+            box-shadow: none;
+        }
+
+        .btn-outline:hover {
+            background: var(--text-main);
+            color: var(--bg-color);
+            box-shadow: none;
+        }
+
         .text-gradient {
             background: linear-gradient(90deg, var(--brand-green), var(--brand-pink));
             -webkit-background-clip: text;
@@ -615,8 +650,13 @@
     <!-- Hero Section -->
     <header class="hero">
         <div class="hero-content">
-            <h1>Building <span class="text-gradient">Electrifying</span> Digital Worlds</h1>
-            <p>Independent Game Development Studio established in 2026.</p>
+            <p class="eyebrow">A Family Game Studio in Auckland</p>
+            <h1>Small <span class="text-gradient">Spark.</span> Big Worlds.</h1>
+            <p class="hero-sub">Two parents, two kids, one shed full of ideas. We build games in the open and teach our kids the whole ride along the way.</p>
+            <div class="hero-actions">
+                <a href="https://play.google.com/store/apps/details?id=transonic.vonk.com" class="btn" target="_blank" rel="noopener noreferrer">Play Transonic</a>
+                <a href="#about" class="btn btn-outline">Read Our Story</a>
+            </div>
         </div>
     </header>
 
